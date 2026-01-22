@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reset Your Password</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; background-color: #f8fafc;">
+    <table width="100%" cellpadding="0" cellspacing="0" style="background-color: #f8fafc; padding: 40px 20px;">
+        <tr>
+            <td align="center">
+                <!-- Main Container -->
+                <table width="600" cellpadding="0" cellspacing="0" style="background-color: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);">
+                    
+                    <!-- Header -->
+                    <tr>
+                        <td style="background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%); padding: 40px 30px; text-align: center;">
+                            <div style="font-size: 60px; margin-bottom: 16px;">🌳</div>
+                            <h1 style="color: #ffffff; font-size: 28px; font-weight: 700; margin: 0 0 8px 0;">Namma Vriksha</h1>
+                            <p style="color: #ffffff; font-size: 16px; margin: 0; opacity: 0.95;">Tree Monitor Bengaluru</p>
+                        </td>
+                    </tr>
+
+                    <!-- Content -->
+                    <tr>
+                        <td style="padding: 40px 30px;">
+                            <h2 style="color: #1f2937; font-size: 24px; font-weight: 700; margin: 0 0 20px 0;">Reset Your Password</h2>
+                            
+                            <p style="color: #6b7280; font-size: 16px; line-height: 1.6; margin: 0 0 16px 0;">
+                                Hi there! 👋
+                            </p>
+                            
+                            <p style="color: #6b7280; font-size: 16px; line-height: 1.6; margin: 0 0 16px 0;">
+                                We received a request to reset the password for your Namma Vriksha account.
+                            </p>
+                            
+                            <p style="color: #6b7280; font-size: 16px; line-height: 1.6; margin: 0 0 24px 0;">
+                                Click the button below to create a new password:
+                            </p>
+
+                            <!-- Reset Button - FIXED: Using .ConfirmationURL -->
+                            <div style="text-align: center; margin: 32px 0;">
+                                <a href="{{ .ConfirmationURL }}" 
+                                   style="display: inline-block; padding: 16px 40px; background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%); color: #ffffff; text-decoration: none; border-radius: 12px; font-size: 16px; font-weight: 600; box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3);">
+                                    🔑 Reset My Password
+                                </a>
+                            </div>
+
+                            <!-- Alternative Link -->
+                            <div style="background-color: #f8fafc; border-radius: 8px; padding: 16px; margin: 24px 0;">
+                                <p style="color: #6b7280; font-size: 14px; margin: 0 0 8px 0;">
+                                    <strong>Button not working?</strong> Copy and paste this link into your browser:
+                                </p>
+                                <p style="color: #22c55e; font-size: 13px; word-break: break-all; margin: 0;">
+                                    {{ .ConfirmationURL }}
+                                </p>
+                            </div>
+
+                            <!-- Security Notice -->
+                            <div style="background-color: #fef3c7; border-left: 4px solid #f59e0b; padding: 16px; margin: 24px 0; border-radius: 8px;">
+                                <p style="color: #92400e; font-size: 14px; margin: 0; line-height: 1.5;">
+                                    ⚠️ <strong>Security Notice:</strong><br>
+                                    • This link will expire in <strong>60 minutes</strong><br>
+                                    • If you didn't request this, please ignore this email<br>
+                                    • Your password hasn't been changed yet
+                                </p>
+                            </div>
+
+                            <!-- What Happens Next -->
+                            <div style="margin: 24px 0;">
+                                <h3 style="color: #1f2937; font-size: 16px; font-weight: 600; margin: 0 0 12px 0;">What happens next?</h3>
+                                <ol style="color: #6b7280; font-size: 14px; line-height: 1.6; margin: 0; padding-left: 20px;">
+                                    <li style="margin-bottom: 8px;">Click the button above to open the password reset page</li>
+                                    <li style="margin-bottom: 8px;">Enter your new password (minimum 8 characters)</li>
+                                    <li style="margin-bottom: 8px;">Confirm your new password</li>
+                                    <li style="margin-bottom: 8px;">Sign in to the app with your new password</li>
+                                </ol>
+                            </div>
+
+                            <!-- Divider -->
+                            <hr style="border: none; border-top: 1px solid #e5e7eb; margin: 32px 0;">
+
+                            <!-- Footer Message -->
+                            <p style="color: #9ca3af; font-size: 13px; line-height: 1.5; margin: 0;">
+                                This email was sent to <strong>{{ .Email }}</strong>. If you didn't request a password reset, you can safely ignore this email. Your password will remain unchanged.
+                            </p>
+                        </td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td style="background-color: #f8fafc; padding: 24px 30px; text-align: center; border-top: 1px solid #e5e7eb;">
+                            <p style="color: #6b7280; font-size: 14px; margin: 0 0 8px 0;">
+                                🌳 <strong style="color: #22c55e;">Namma Vriksha</strong> - Protecting Bengaluru's Green Cover
+                            </p>
+                            <p style="color: #9ca3af; font-size: 12px; margin: 0 0 12px 0;">
+                                Track trees, report issues, suggest plantations
+                            </p>
+                        </td>
+                    </tr>
+
+                </table>
+
+                <!-- Additional Footer -->
+                <table width="600" cellpadding="0" cellspacing="0" style="margin-top: 20px;">
+                    <tr>
+                        <td style="text-align: center; padding: 0 20px;">
+                            <p style="color: #9ca3af; font-size: 11px; line-height: 1.5; margin: 0;">
+                                This is an automated email. Please do not reply to this message.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+

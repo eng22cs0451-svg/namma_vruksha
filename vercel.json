@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "name": "namma-vriksha-reset",
+  "builds": [
+    {
+      "src": "reset-password.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/reset-password",
+      "dest": "/reset-password.html"
+    },
+    {
+      "src": "/",
+      "dest": "/reset-password.html"
+    }
+  ]
+}
+
